@@ -98,7 +98,7 @@ src/
 
 ## 🌐 Live Demo
 
-Deployed on Vercel: **https://stellar-white-belt-chi.vercel.app**
+Deployed on Vercel: **https://stellar-white-belt-alpha.vercel.app**
 
 > Requires the [Freighter](https://www.freighter.app/) extension set to **Test Net** to interact.
 
