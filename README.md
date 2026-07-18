@@ -41,7 +41,7 @@ and **send XLM** on the Stellar test network — with clear success / error feed
 
 ### Install & run
 ```bash
-git clone https://github.com/<your-username>/stellar-white-belt.git
+git clone https://github.com/ozkan4186/stellar-white-belt.git
 cd stellar-white-belt
 npm install
 npm run dev
