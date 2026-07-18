@@ -73,11 +73,11 @@ npm run preview    # preview the production build
 
 | Wallet connected | Balance displayed |
 |---|---|
-| ![Wallet connected](docs/screenshots/1-connected.png) | ![Balance](docs/screenshots/2-balance.png) |
+| ![Wallet connected](docs/screenshots/connected.png) | ![Balance](docs/screenshots/balance.png) |
 
 | Successful transaction | Result shown to user |
 |---|---|
-| ![Send success](docs/screenshots/3-success.png) | ![Tx result](docs/screenshots/4-result.png) |
+| ![Send success](docs/screenshots/success.png) | ![Tx result](docs/screenshots/result.png) |
 
 ---
 
